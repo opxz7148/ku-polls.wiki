@@ -7,6 +7,6 @@ KU-polls will is a free minimal and easy to use web-application for conduct a po
 Powered by Python with Django web framework
 
 * [Vision and scope](https://github.com/opxz7148/ku-polls/wiki/Vision-&-Scope)
-* [Requirement](https://github.com/opxz7148/ku-polls/requirements.txt)
+* [Requirement](https://github.com/opxz7148/ku-polls/blob/main/requirements.txt)
 
 
