@@ -5,7 +5,7 @@ KU-polls will is a free minimal and easy to use web-application for conduct a po
 # Project documentation
 
 * [[Vision and scope]]
-* [[Requirement]]
+* [[Requirements]]
 * [[Development plan]]
 
 
