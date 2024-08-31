@@ -92,5 +92,5 @@ Each iteration starts on Monday and ends on Sunday.
 |     3     | Revised domain class model that includes User and Votes owned by a User is recorded on the wiki. |
 |           | Username-password authentication works. |
 |           | Users are required to authenticate in order to vote. |
-|     4     | Application runs on platforms meeting the software requrements. |
+|     4     | Application runs on platforms meeting the software requirements. |
 |           | Installation includes data to easily create initial user credentials and poll questions. |

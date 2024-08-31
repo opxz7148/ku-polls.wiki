@@ -1,7 +1,7 @@
 # Iteration 1 plan
 
 ## Iteration goal
-Workable poll web-application with list of polls with multiple choice. Visitor can select polls to vote and select a choice then click "Vote" to cast their vote. Application will show corerect number of vote for each poll question and each choice. Poll also has available date, polls will available between start and end date then it will unavailable.
+Workable poll web-application with list of polls with multiple choice. Visitor can select polls to vote and select a choice then click "Vote" to cast their vote. Application will show correct number of vote for each poll question and each choice. Poll also has available date, polls will available between start and end date then it will unavailable.
 
 ## Feature
 - Display a list of poll questions with multiple choices.
