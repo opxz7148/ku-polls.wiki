@@ -1,21 +1,24 @@
 # Iteration 2 plan
 
 ## Iteration Goal
-Develop further from iteration 1 by make polls conductor able to set end date of polls. After reach end dates polls wont be appear on user homepage and unable to vote anymore even if user try to reach it via URL. Also make navigating through application easier by add navigation button on each page allow user to navigate to each page such as polls result, index page more easier.
+Develop further from iteration 1 by make polls conductor able to set end date of polls. After reach end dates polls is unable to vote anymore even if user try to vote it via URL ut user still able to see polls result. Also make navigating through application easier by add navigation button on each page allow user to navigate to each page such as polls result, index page more easier.
 
 ## Feature
 - Polls conductor able to set polls end date.
 - Polls will unavailable before published_date and after end_date.
-- Redirect user back after user try to reach unavailable polls
+- Remove vote button for question that already unavailable
+- Redirect user back after user try to vote unavailable polls via URL
 - User able to navigate throughout website with navigate button
 
 ## Milestone
 - Able to set polls end date
-- Polls that unavailable won't appear on poll list.
+- Only published polls will appear on index page and redirect user back when they try to reach polls that aren't published yet via URL.
+- User can't vote unavailable polls and redirect user back when they try to vote via URL.
 - User able to redirect with redirect button.
 
 ## Acceptance criteria
 - Poll list show only available polls.
-- User can't reach unavailable polls via URL. 
+- User can't vote polls that isn't published yet or already end via URL. 
+- User able to navigate through each page with navigation button
 
 
