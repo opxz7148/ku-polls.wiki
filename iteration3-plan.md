@@ -16,6 +16,6 @@ With this model UserVote act as a medium between 2 models. Each record will asso
 
 ```python
 def votes(choice: Choice) -> int:
-        return UserVote.filter(choice = choice=choice.id).count()
+        return UserVote.filter(choice=choice.id).count()
 
 ```
