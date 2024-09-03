@@ -1,0 +1,13 @@
+# Domain model
+
+## Iteration-3 domain model
+
+![domain model](./img/ku-polls-domain-diagram-iteration3.png)
+
+With this model UserVote act as a medium between 2 models. Each record will associated to 1 user primary ey and 1 choice primary key. This model are able to count number of vote by filter UserVote with primary keys of choice then count number of record.
+
+```python
+def votes(choice: Choice) -> int:
+        return UserVote.filter(choice=choice.id).count()
+
+```
