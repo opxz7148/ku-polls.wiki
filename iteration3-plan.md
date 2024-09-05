@@ -1,22 +1,22 @@
 # Iteration 3 plan
 
 ## Iteration goal
-    Improve polls integrity by force user to authenticate (Login) before vote and allowed then to vote only once each polls.
+Improve polls integrity by force user to authenticate (Login) before vote and allowed then to vote only once each polls.
 
 ## Feature
-    - Visitor must authenticate in order to submit a vote or change their previous vote
-    - Login / Logout system
-    - Authenticated user gets only 1 vote per poll.
-    - User able to change their vote during available time.
-    - Visual confirmation when user has vote or change their vote successfully.
+- Visitor must authenticate in order to submit a vote or change their previous vote
+- Login / Logout system
+- Authenticated user gets only 1 vote per poll.
+- User able to change their vote during available time.
+- Visual confirmation when user has vote or change their vote successfully.
 
 ## Milestone
-    - Login/logout got implemented.
-    - Restrict user to vote only once on each poll and allow them to change their vote.
+- Login/logout got implemented.
+- Restrict user to vote only once on each poll and allow them to change their vote.
 
 ## Acceptance criteria
-    - User able to login/logout
-    - User can vote only once per polls and able to change their vote during available time
+- User able to login/logout
+- User can vote only once per polls and able to change their vote during available time
 
 
 ## Domain Model
