@@ -14,7 +14,8 @@ Develop further from iteration 1 by make polls conductor able to set end date of
 - Able to set polls end date
 - Only published polls will appear on index page and redirect user back when they try to reach polls that aren't published yet via URL.
 - User can't vote unavailable polls and redirect user back when they try to vote via URL.
-- User able to redirect with redirect button.
+- Navigation links allow access to any page without using browser "back" button.
+- Sensitive configuration parameters and secret can be modified without changing the source code.
 
 ## Acceptance criteria
 - Poll list show only available polls.

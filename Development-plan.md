@@ -82,15 +82,18 @@ Each iteration starts on Monday and ends on Sunday.
 
 | Iteration | Milestone |
 |:---------:|-----------|
-|     1     | Application displays a list of active poll questions and detail pages with the choices available for each question. |
+|     1     | Application able to list available polls in homepage and it's choice in a detail page. |
 |           | A visitor can select and submit a choice ("vote") for a poll question. |
 |           | Application correctly shows total "votes" for each choice in each poll. The results are persistent across app restarts. |
 |           | Domain model established and recorded in wiki as a UML diagram. |
 |     2     | Navigation links allow access to any page without using browser "back" button. |
-|           | A visitor can view poll results without voting. |
-|           | Sensitive configuration parameters and secret can be modified without changing the source code. |
+|           | Able to set polls end date |
+|           | Only published polls will appear on index page and redirect user back when they try to reach polls that aren't published yet via URL. |
+|           | User can't vote unavailable polls and redirect user back when they try to vote via URL.|
+|           | Sensitive configuration parameters and secret can be modified without changing the source code.|
 |     3     | Revised domain class model that includes User and Votes owned by a User is recorded on the wiki. |
 |           | Username-password authentication works. |
 |           | Users are required to authenticate in order to vote. |
+|           | Restrict user to vote only once on each poll and allow them to change their vote.|
 |     4     | Application runs on platforms meeting the software requirements. |
 |           | Installation includes data to easily create initial user credentials and poll questions. |
